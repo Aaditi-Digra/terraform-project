@@ -8,11 +8,4 @@ terraform {
     }
   }
 
-  # backend "s3" {
-  #   bucket         = "YOUR-UNIQUE-TERRAFORM-STATE-BUCKET-NAME"
-  #   key            = "dev/terraform.tfstate"
-  #   region         = "ap-south-2"
-  #   dynamodb_table = "terraform-state-locks"
-  #   encrypt        = true
-  # }
-}
+ 
